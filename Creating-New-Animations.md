@@ -5,6 +5,7 @@ You can find usage instructions there.
 
 When you are ready to export your animation, copy the animation text and paste it in a `.txt` file.
 Save the animation to **Animations/CHAMPION_NAME/your_animation.txt**. Give it a descriptive name, such as *q_cast.txt*.
+You can see animation examples in the Animations folder
 
 ## Animation Format
 If you wish to make your own animation designer or wish to change a file manually, it's useful to know the custom format.
