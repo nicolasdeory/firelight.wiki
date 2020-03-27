@@ -20,5 +20,3 @@ A two-frame animation for a 5 LED strip will look like this:
 5,2
 0,0,0,59,255,62,255,51,210,0,0,0,0,0,0,0,0,0,0,0,0,59,255,62,255,51,210,0,0,0
 ```
-This code would generate the following animation.
-![](repo/led-designer.gif)
