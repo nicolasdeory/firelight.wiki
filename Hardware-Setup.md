@@ -1,4 +1,4 @@
-*(This should be better documented)*.
+*(This should be better documented)*
 
 You should have a NodeMCU board running WLED. You can find setup instructions [here](https://github.com/Aircoookie/WLED).
 Make sure you have done the following:
