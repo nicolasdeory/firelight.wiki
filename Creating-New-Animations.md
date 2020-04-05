@@ -1,8 +1,19 @@
 You can create LED animations via [the visual editor](https://github.com/nicolasdeory/LED-AnimationDesigner).
 You can find usage instructions there.
 
-**It is important that you set the number of LEDs to 170**. Let's keep it uniform for now, so all animations are adjusted for the same LED strip size.
+## Animation Modes
+There are multiple animation modes, each designed to run in a specific medium. **Keyboard mode** animations run best on a keyboard (but do work on a LED Strip), and **Line mode** animations run well everywhere
 
+### Line Mode
+To make a Line Mode animation, **set the number of LEDs to 170**. Why 170? Let's keep it uniform for now, so all animations are adjusted for the same LED strip size.
+
+### Keyboard Mode
+If you're making an animation especially designed for a keyboard, set the number of LEDs to -1.
+
+### Which mode do I use?
+If your animation looks good in a single row of LEDs, _please_ use **Line Mode**. It will look way better on LED strips, mice, and other hardware that isn't a keyboard. If your animation takes advantage of the keyboard layout, then go ahead and use **Keyboard Mode**.
+
+## Exporting
 When you are ready to export your animation, copy the animation text and paste it in a `.txt` file.
 Save the animation to **Animations/CHAMPION_NAME/your_animation.txt**. Give it a descriptive name, such as *q_cast.txt*.
 You can see animation examples in the Animations folder
