@@ -1,6 +1,8 @@
 You can create LED animations via [the visual editor](https://github.com/nicolasdeory/LED-AnimationDesigner).
 You can find usage instructions there.
 
+### Keep in mind that most of the information below is outdated. You will find more accurate instructions in the animation designer itself.
+
 ## Animation Modes
 There are multiple animation modes, each designed to run in a specific medium. **Keyboard mode** animations run best on a keyboard (but do work on a LED Strip), and **Line mode** animations run well everywhere
 
